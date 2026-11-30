@@ -1,6 +1,30 @@
 {
- "updated": "2026-11-27T06:39:16+00:00",
+ "updated": "2026-11-30T06:39:35+00:00",
  "editions": [
+  {
+   "id": "2026-11-30",
+   "date": "2026-11-30",
+   "file": "editions/2026-11-30.md",
+   "title": "Veille PV & BESS — lundi 30 novembre 2026",
+   "periode": "vendredi 27 novembre (matin) → lundi 30 novembre (matin), week-end compris. La période est calme côté textes officiels. L'article 82 du PLF 2027 est débattu au Sénat à partir d'aujourd'hui. Le cahier des charges de l'AO « super neutre », les résultats de l'AO neutre P5 et le tableau de bord SDES du troisième trimestre ne sont toujours pas publiés.",
+   "essentiel": [
+    "S06-S10 : la veille du débat au Sénat, un collectif de producteurs, « Les Défenseurs de la parole donnée », a publié une lettre ouverte au Premier ministre dans La Tribune Dimanche contre la résiliation des anciens contrats d'achat.",
+    "Prix à terme : à la clôture du 27 novembre, le CAL27 baseload baisse à 114,97 €/MWh. Le CAL28 monte à 65,24 €/MWh et le CAL29 à 59,90 €/MWh.",
+    "Stockage : Modo Energy chiffre à environ 4,7 k£/MW/an le coût des indisponibilités des batteries britanniques, dont la disponibilité est passée de 94 % à 92 %. Xerfi publie une étude qui met en doute la rentabilité du boom des batteries.",
+    "Technologies : l'IPVF a inauguré à Palaiseau, avec Voltec Solar, la première ligne pilote européenne de modules tandem pérovskite-silicium à quatre terminaux. L'objectif est un rendement de 26 % fin 2027.",
+    "M&A : aucune transaction PV ou BESS notable en France sur la période. Côté IPP, Tenea Energies, la coentreprise de Tenergie et Homea, a bouclé 72,5 M€ de financement pour 9 méthaniseurs."
+   ],
+   "sections": [
+    "Réglementation & tarifs",
+    "Appels d'offres & marché",
+    "Stockage / BESS",
+    "M&A & IPP",
+    "Projets & industrie",
+    "Technologies & équipements",
+    "À surveiller"
+   ],
+   "items": 7
+  },
   {
    "id": "2026-11-27",
    "date": "2026-11-27",
