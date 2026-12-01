@@ -1,6 +1,30 @@
 {
- "updated": "2026-11-30T06:39:35+00:00",
+ "updated": "2026-12-01T06:39:12+00:00",
  "editions": [
+  {
+   "id": "2026-12-01",
+   "date": "2026-12-01",
+   "file": "editions/2026-12-01.md",
+   "title": "Veille PV & BESS — mardi 1er décembre 2026",
+   "periode": "lundi 30 novembre (matin) → mardi 1er décembre (matin). L'actualité est dominée par la bataille sur les contrats S06-S10 avant le vote du Sénat (8 et 9 décembre). Le cahier des charges de l'AO « super neutre », les résultats de l'AO neutre P5, le tableau de bord SDES du troisième trimestre et les règles d'implantation des batteries annoncées pour le 1er décembre ne sont toujours pas publiés.",
+   "essentiel": [
+    "S06-S10 : la Fédération bancaire française, le SER et Enerplan demandent ensemble au Premier ministre de retirer la résiliation anticipée des anciens contrats PV. Ils estiment à au moins 3 Md€ les financements bancaires concernés. Au Sénat, plus de 210 sénateurs sur 348 se sont déjà prononcés pour le maintien des contrats.",
+    "Stockage : Engie Green (devenue « Engie Renouvelables et batteries France ») vise 300 à 400 MW de batteries en service en France en 2030. L'entreprise prévient que cet objectif pourrait être fortement revu à la baisse sans soutien public plus net aux renouvelables.",
+    "Prix à terme : à la clôture du 30 novembre, le CAL27 baseload remonte à 117,34 €/MWh. Le CAL28 est stable à 65,44 €/MWh et le CAL29 à 59,74 €/MWh.",
+    "Auvergne-Rhône-Alpes : Solarhona, la filiale solaire de la CNR, s'associe au Crédit Agricole Centre-Est pour accompagner des projets photovoltaïques sur l'autoconsommation, les PPA de long terme et le stockage.",
+    "M&A & IPP : TotalEnergies rachète à RES le projet britannique Steeple (450 MW de PV et 150 MW de batteries). Voltalia nomme Guillaume Hintzy directeur administratif et financier."
+   ],
+   "sections": [
+    "Réglementation & tarifs",
+    "Appels d'offres & marché",
+    "Stockage / BESS",
+    "M&A & IPP",
+    "Projets & industrie",
+    "Technologies & équipements",
+    "À surveiller"
+   ],
+   "items": 13
+  },
   {
    "id": "2026-11-30",
    "date": "2026-11-30",
