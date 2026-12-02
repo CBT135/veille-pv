@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-01T06:39:12+00:00",
+ "updated": "2026-12-02T06:38:13+00:00",
  "editions": [
+  {
+   "id": "2026-12-02",
+   "date": "2026-12-02",
+   "file": "editions/2026-12-02.md",
+   "title": "Veille PV & BESS — mercredi 2 décembre 2026",
+   "periode": "mardi 1er décembre (matin) → mercredi 2 décembre (matin). La journée est marquée par les difficultés de deux développeurs actifs en France et par un nouveau report au Sénat sur les contrats S06-S10. Le cahier des charges de l'AO « super neutre », les résultats de l'AO neutre P5, le tableau de bord SDES du troisième trimestre et les règles d'implantation des batteries ne sont toujours pas publiés.",
+   "essentiel": [
+    "S06-S10 : l'examen au Sénat de la résiliation des anciens contrats PV et de la renégociation des tarifs de l'éolien en mer est avancé au dimanche 6 décembre. La Coordination rurale et une sénatrice RN rejoignent le camp du maintien des contrats.",
+    "IPP : GLHD, développeur agrivoltaïque détenu à 50 % par EDF power solutions, annonce la suppression d'une partie de ses quelque 40 postes. Renner Energies a présenté à son CSE un projet de suppressions qui pourrait toucher tous les salariés de sa filiale française, après l'échec d'une cession.",
+    "Prix à terme : à la clôture du 1er décembre, le CAL27 baseload est à 117,42 €/MWh, le CAL28 à 66,03 €/MWh et le CAL29 à 59,75 €/MWh, quasi stables.",
+    "Hybride : en Guyane, Voltalia associe 43 MW de PV à un BESS de 135 MWh fourni par Entech, soit plus de 3 h de stockage pour 1 MW de PV."
+   ],
+   "sections": [
+    "Réglementation & tarifs",
+    "Appels d'offres & marché",
+    "Stockage / BESS",
+    "M&A & IPP",
+    "Projets & industrie",
+    "Technologies & équipements",
+    "À surveiller"
+   ],
+   "items": 10
+  },
   {
    "id": "2026-12-01",
    "date": "2026-12-01",
