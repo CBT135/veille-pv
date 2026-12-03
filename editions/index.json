@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-02T06:38:13+00:00",
+ "updated": "2026-12-03T06:39:09+00:00",
  "editions": [
+  {
+   "id": "2026-12-03",
+   "date": "2026-12-03",
+   "file": "editions/2026-12-03.md",
+   "title": "Veille PV & BESS — jeudi 3 décembre 2026",
+   "periode": "mercredi 2 décembre (matin) → jeudi 3 décembre (matin). La journée est dominée par le rachat par TotalEnergies des actifs d'Enerparc, en insolvabilité, et par la mobilisation contre la résiliation des contrats S06-S10 avant l'examen au Sénat du 6 décembre. Rien de nouveau sur l'AO « super neutre », les résultats de l'AO neutre P5, le tableau de bord SDES du troisième trimestre ni les règles d'implantation des batteries.",
+   "essentiel": [
+    "M&A : TotalEnergies reprend à l'administrateur judiciaire les actifs de l'Allemand Enerparc, soit 2 GW de PV en exploitation et un portefeuille de 5 GW en développement. Les actifs PV de qualité en difficulté trouvent preneur auprès des énergéticiens.",
+    "S06-S10 : quinze organisations (filière, collectivités, financeurs) demandent au Premier ministre de retirer l'amendement gouvernemental II-1168. France Renouvelables est reçue le 3 décembre à Matignon, et le gouvernement évoque une prime complémentaire pour les installations agricoles.",
+    "Prix à terme en hausse avec la vague de froid : le CAL27 baseload clôture le 2 décembre à 123,07 €/MWh (+5,65 €/MWh sur la veille), le CAL28 à 69,97 €/MWh et le CAL29 à 62,18 €/MWh. Le spot français est attendu à 865 €/MWh le 3 décembre à 18h45.",
+    "BayWa r.e. deviendra « neo r.e. » le 1er mars 2027, dans le cadre de son projet d'indépendance vis-à-vis de BayWa AG et d'EIP."
+   ],
+   "sections": [
+    "Réglementation & tarifs",
+    "Appels d'offres & marché",
+    "Stockage / BESS",
+    "M&A & IPP",
+    "Projets & industrie",
+    "Technologies & équipements",
+    "À surveiller"
+   ],
+   "items": 11
+  },
   {
    "id": "2026-12-02",
    "date": "2026-12-02",
