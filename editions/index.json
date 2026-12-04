@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-03T06:39:09+00:00",
+ "updated": "2026-12-04T06:37:46+00:00",
  "editions": [
+  {
+   "id": "2026-12-04",
+   "date": "2026-12-04",
+   "file": "editions/2026-12-04.md",
+   "title": "Veille PV & BESS — vendredi 4 décembre 2026",
+   "periode": "jeudi 3 décembre (matin) → vendredi 4 décembre (matin). La CRE lance une collecte de données sur les coûts et les recettes des centrales solaires soutenues, Amarenco boucle 72 M€ de dette pour 47,4 MW en France et Harmony Energy met en service une deuxième batterie de 100 MW. Rien de nouveau sur l'AO « super neutre », les résultats de l'AO neutre P5, le tableau de bord SDES du troisième trimestre ni les règles d'implantation des batteries.",
+   "essentiel": [
+    "La CRE lance une campagne de collecte de données sur les coûts et les recettes des centrales PV de plus de 300 kWc soutenues (S21 et appels d'offres), pour vérifier que le niveau de soutien est bien calibré. Ces données pourraient servir à réviser les prix plafonds.",
+    "M&A et financement : Amarenco obtient 72 M€ de Crédit Agricole Transitions & Énergies pour construire un portefeuille de 47,4 MW en France, soit environ 1,5 M€ de dette par MW.",
+    "Stockage : Harmony Energy met sous tension Foriaux (Eure), sa deuxième batterie de 100 MW en France après Cheviré.",
+    "Prix : le spot français a atteint en moyenne 212 €/MWh en novembre, un record depuis 2022. Les prix à terme refluent légèrement le 3 décembre (CAL27 à 121,24 €/MWh, CAL28 à 69,14 €/MWh).",
+    "IPP : Girasole Energies dépasse 200 MWc en exploitation avec un mois d'avance, et RGreen Invest réoriente une partie de sa stratégie vers l'électrification des usages."
+   ],
+   "sections": [
+    "Réglementation & tarifs",
+    "Appels d'offres & marché",
+    "Stockage / BESS",
+    "M&A & IPP",
+    "Projets & industrie",
+    "Technologies & équipements",
+    "À surveiller"
+   ],
+   "items": 12
+  },
   {
    "id": "2026-12-03",
    "date": "2026-12-03",
