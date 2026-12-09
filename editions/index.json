@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-08T06:38:12+00:00",
+ "updated": "2026-12-09T06:43:43+00:00",
  "editions": [
+  {
+   "id": "2026-12-09",
+   "date": "2026-12-09",
+   "file": "editions/2026-12-09.md",
+   "title": "Veille PV & BESS — mercredi 9 décembre 2026",
+   "periode": "du mardi 8 décembre (matin) au mercredi 9 décembre (matin). Trois nouvelles touchent les sujets suivis : le gouvernement fait dépendre le volume de l'AO « super neutre » du budget, la CRE a rendu un avis favorable sur le projet d'arrêté « hybridation » et RTE prépare une nouvelle enchère Cartostock pour 2027. Rien de nouveau sur les résultats de l'AO neutre P5, le tableau de bord SDES du troisième trimestre ni l'arrêté ICPE stockage. Au Sénat, l'examen du PLF 2027 se termine aujourd'hui.",
+   "essentiel": [
+    "AO « super neutre » : selon le cabinet du ministère, cité par GreenUnivers, le volume de 1,5 GW reste l'objectif, mais il ne sera maintenu que si le budget dégage les marges nécessaires. Une baisse du volume est donc possible.",
+    "Hybridation : le 8 décembre, la CRE a rendu un avis favorable sur le projet d'arrêté « hybridation ». C'est le texte attendu pour ajouter du stockage aux installations PV.",
+    "Batteries : selon GreenUnivers, RTE prévoit en 2027 une nouvelle enchère Cartostock pour attribuer de la capacité réseau aux batteries. Elle n'acceptera que des offres qui limitent le fonctionnement de la batterie.",
+    "M&A en Auvergne-Rhône-Alpes : dix fonds de Caisses régionales du Crédit Agricole portent à 62,5 % leur participation dans Solarhona Invest. Ils deviennent ainsi majoritaires aux côtés de la CNR.",
+    "Jurisprudence : la cour administrative d'appel (CAA) de Toulouse juge que le préfet doit exiger une dérogation « espèces protégées » dès que le risque est suffisamment caractérisé, même si les travaux n'ont pas commencé. L'affaire concerne une centrale PV flottante d'Akuo."
+   ],
+   "sections": [
+    "Réglementation & tarifs",
+    "Appels d'offres & marché",
+    "Stockage / BESS",
+    "M&A & IPP",
+    "Projets & industrie",
+    "Technologies & équipements",
+    "Juridique",
+    "À surveiller"
+   ],
+   "items": 12
+  },
   {
    "id": "2026-12-08",
    "date": "2026-12-08",
