@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-09T06:43:43+00:00",
+ "updated": "2026-12-10T06:39:28+00:00",
  "editions": [
+  {
+   "id": "2026-12-10",
+   "date": "2026-12-10",
+   "file": "editions/2026-12-10.md",
+   "title": "Veille PV & BESS — jeudi 10 décembre 2026",
+   "periode": "du mercredi 9 décembre (matin) au jeudi 10 décembre (matin). Journée dominée par le salon EnerGaïa à Montpellier. Deux sujets suivis bougent : l'article 82 du PLF 2027, que le gouvernement veut maintenir malgré le vote du Sénat, et les prix de l'électricité, avec un record en infrajournalier le 7 décembre. Rien de nouveau sur l'AO « super neutre », les résultats de l'AO neutre P5, l'arrêté « hybridation » (avis de la CRE du 8 décembre, arrêté pas encore publié), l'arrêté ICPE stockage ni le tableau de bord SDES du troisième trimestre.",
+   "essentiel": [
+    "PLF 2027 : à EnerGaïa, Jules Nyssen (SER) dénonce la volonté du gouvernement de maintenir l'article 82 sur les anciens contrats d'achat PV, que le Sénat a vidé de l'essentiel. La version finale se jouera en CMP ou par 49.3 avant le 17 décembre.",
+    "Prix : selon Modo Energy, le prix infrajournalier français a atteint le 7 décembre un record de 3 220 €/MWh, à cause du brouillard (production solaire plus faible que prévu) et d'une demande au-dessus des prévisions.",
+    "M&A : le vendeur évoqué lundi par PeakLoad est identifié. RGreen Invest veut céder une partie de sa participation dans Renalfa, IPP de 2,8 GW en Europe centrale et orientale. En Allemagne, Re:cap rachète à Trianel un projet BESS prêt à construire de 103 MW / 309 MWh.",
+    "Équipements : Nidec Conversion présente à EnerGaïa ses conteneurs de stockage ACBOX assemblés en France, à La Fouillouse (Loire), en Auvergne-Rhône-Alpes.",
+    "Filière : selon une tribune d'Actu-Environnement, les offres d'emploi dans la production d'électricité renouvelable ont chuté de 90 % en quatre ans. À l'inverse, le financement participatif tient : Lendosphere et Lendopolis dépassent 950 M€ collectés."
+   ],
+   "sections": [
+    "Réglementation & tarifs",
+    "Appels d'offres & marché",
+    "Stockage / BESS",
+    "M&A & IPP",
+    "Projets & industrie",
+    "Technologies & équipements",
+    "À surveiller"
+   ],
+   "items": 11
+  },
   {
    "id": "2026-12-09",
    "date": "2026-12-09",
