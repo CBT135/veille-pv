@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-10T06:39:28+00:00",
+ "updated": "2026-12-11T06:39:32+00:00",
  "editions": [
+  {
+   "id": "2026-12-11",
+   "date": "2026-12-11",
+   "file": "editions/2026-12-11.md",
+   "title": "Veille PV & BESS — vendredi 11 décembre 2026",
+   "periode": "du jeudi 10 décembre (matin) au vendredi 11 décembre (matin), dernière journée d'EnerGaïa. Le sujet suivi n° 1 bouge enfin : la CRE a mis en ligne le 7 décembre le cahier des charges de la 1re période de l'AO « PPE3 Neutre » (le « super neutre »), avec un dépôt des offres du 26 janvier au 4 février 2027. Nous ne l'avions pas relevé dans les éditions précédentes. Le PLF 2027 entre dans sa dernière ligne droite : la CMP a échoué le 9 décembre au soir. Rien de nouveau sur les résultats de l'AO neutre P5, l'arrêté « hybridation », l'arrêté ICPE stockage, le tableau de bord SDES du troisième trimestre ni les prix à terme (dernière clôture connue : 4 décembre).",
+   "essentiel": [
+    "AO « PPE3 Neutre » (super neutre) : le cahier des charges de la 1re période est publié. Les questions sont ouvertes jusqu'au 14 décembre et le dépôt des offres a lieu du 26 janvier au 4 février 2027 (PV de 1 à moins de 80 MWc). Le volume n'est pas fixé et, selon GreenUnivers, l'attribution pourrait glisser après la présidentielle.",
+    "PLF 2027 : le Sénat a adopté le budget le 9 décembre (188 voix contre 123) et la CMP a échoué le soir même. L'Assemblée reprend le texte aujourd'hui en nouvelle lecture, avec un 49.3 attendu, ce qui permettrait au gouvernement de rétablir l'article 82 sur les contrats PV. Lecture définitive visée les 18 ou 19 décembre.",
+    "Biodiversité : l'OFB, l'ADEME, Enerplan et le SER publient BIODIVoltaïque, 11 protocoles standardisés et facultatifs pour suivre l'impact des centrales au sol.",
+    "Stockage : Verkor se diversifie dans le stockage stationnaire et fournira ses cellules à Sirea pour un BESS entièrement fabriqué en France. Qair signe avec CATL son plus gros contrat de batteries (200 MW / 800 MWh en Pologne).",
+    "M&A : le développeur allemand PNE relance son processus de vente et attend des offres non engageantes la semaine prochaine."
+   ],
+   "sections": [
+    "Réglementation & tarifs",
+    "Appels d'offres & marché",
+    "Stockage / BESS",
+    "M&A & IPP",
+    "Projets & industrie",
+    "Technologies & équipements",
+    "À surveiller"
+   ],
+   "items": 9
+  },
   {
    "id": "2026-12-10",
    "date": "2026-12-10",
