@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-11T06:39:32+00:00",
+ "updated": "2026-12-14T06:34:58+00:00",
  "editions": [
+  {
+   "id": "2026-12-14",
+   "date": "2026-12-14",
+   "file": "editions/2026-12-14.md",
+   "title": "Veille PV & BESS — lundi 14 décembre 2026",
+   "periode": "du vendredi 11 décembre (matin) au lundi 14 décembre (matin), week-end compris. L'actualité porte surtout sur le budget : le gouvernement a engagé le 49.3 vendredi sur la partie recettes du PLF 2027, et les motions de censure sont examinées aujourd'hui. On connaît aussi le contenu de l'avis de la CRE sur l'hybridation (plafond HTA relevé à 25 MW), et les batteries sont retirées du projet d'arrêté « rampes ». Rien de nouveau sur le volume de l'AO PPE3 Neutre, les résultats de l'AO neutre P5, l'arrêté ICPE stockage ni le tableau de bord SDES du troisième trimestre. Aucune opération de M&A notable n'a eu lieu en France.",
+   "essentiel": [
+    "PLF 2027 : le gouvernement a engagé le 49.3 le 11 décembre sur la partie recettes en nouvelle lecture. Les motions de censure sont examinées aujourd'hui, la nouvelle lecture au Sénat est prévue le 16 décembre et la lecture définitive vers les 18 et 19 décembre. Les sources publiques ne disent pas encore si le texte retenu rétablit la résiliation des contrats S06-S10 et la révision des S21 (article 82).",
+    "Hybridation : selon pv magazine, le projet d'arrêté approuvé par la CRE relève de 17 MW à 25 MW le plafond de raccordement en HTA pour les installations hybrides (production + stockage).",
+    "Arrêté « rampes » : les batteries et l'hydroélectricité sont retirées du projet d'arrêté qui encadre les variations de puissance. Le texte passe au CSE le 17 décembre pour s'appliquer aux lauréats de l'AO super neutre.",
+    "Stockage : environ 790 MW de batteries devraient être raccordés au réseau de transport en 2027. En Allemagne, les revenus des BESS de 2 h tombent à 104 k€/MW/an en novembre (Modo Energy), et BNEF mesure une baisse de seulement 9 % des prix des systèmes clés en main en 2026 (109 $/kWh).",
+    "Équipements : la Commission européenne propose un instrument qui pourrait exclure les onduleurs PV et de stockage des fournisseurs « à haut risque » des projets financés par l'UE."
+   ],
+   "sections": [
+    "Réglementation & tarifs",
+    "Appels d'offres & marché",
+    "Stockage / BESS",
+    "M&A & IPP",
+    "Projets & industrie",
+    "Technologies & équipements",
+    "À surveiller"
+   ],
+   "items": 12
+  },
   {
    "id": "2026-12-11",
    "date": "2026-12-11",
