@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-14T06:34:58+00:00",
+ "updated": "2026-12-15T06:33:58+00:00",
  "editions": [
+  {
+   "id": "2026-12-15",
+   "date": "2026-12-15",
+   "file": "editions/2026-12-15.md",
+   "title": "Veille PV & BESS — mardi 15 décembre 2026",
+   "periode": "du lundi 14 décembre (matin) au mardi 15 décembre (matin). La partie recettes du budget 2027 est adoptée, et le gouvernement a déposé le 14 décembre sa version de l'article 82 : les contrats S06-S10 sont résiliés, la révision des S21 est abandonnée et l'IFER des centrales PV concernées augmente fortement. Les résultats de l'AO neutre P5 seraient imminents. Rien de nouveau sur le volume de l'AO PPE3 Neutre, l'arrêté hybridation (pas encore au JO), l'arrêté ICPE stockage ni le tableau de bord SDES du troisième trimestre.",
+   "essentiel": [
+    "PLF 2027 : les motions de censure ont été rejetées le 14 décembre, la partie recettes est adoptée et un 49.3 est engagé sur les dépenses. L'amendement gouvernemental à l'article 82 résilie les contrats S06-S10 par étapes (dès le 1er février 2027 pour 500 kWc et plus) et abandonne la révision des S21.",
+    "Fiscalité : l'IFER devrait presque doubler au 1er janvier 2027 pour les centrales PV concernées par la majoration, et l'exonération d'accise de l'autoconsommation collective est limitée aux opérations qui n'utilisent pas le réseau public.",
+    "AO neutre P5 : selon GreenUnivers, les résultats seraient imminents, et le ministère pourrait retenir plus que les 500 MW prévus grâce à une liste complémentaire de projets transmise par la CRE.",
+    "M&A / IPP : Terra Nea (fonds d'impact de la Région Sud, géré par Andera Partners) et Sunvolt (Qair) créent la coentreprise Sunvolt Invest. NW contracte un emprunt de 225 M€ pour ses batteries. Renner Energies se prépare à fermer son activité en France.",
+    "Équipements : un incendie dans une usine d'onduleurs Deye en Chine a fait trois morts, et l'impact sur la production est en cours d'évaluation."
+   ],
+   "sections": [
+    "Réglementation & tarifs",
+    "Appels d'offres & marché",
+    "Stockage / BESS",
+    "M&A & IPP",
+    "Projets & industrie",
+    "Technologies & équipements",
+    "À surveiller"
+   ],
+   "items": 13
+  },
   {
    "id": "2026-12-14",
    "date": "2026-12-14",
