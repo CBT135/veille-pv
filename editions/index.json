@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-16T06:33:42+00:00",
+ "updated": "2026-12-17T06:34:12+00:00",
  "editions": [
+  {
+   "id": "2026-12-17",
+   "date": "2026-12-17",
+   "file": "editions/2026-12-17.md",
+   "title": "Veille PV & BESS — jeudi 17 décembre 2026",
+   "periode": "du mercredi 16 décembre (matin) au jeudi 17 décembre (matin). L'arrêté qui porte à 25 MW la limite de raccordement en HTA des centrales hybrides PV + batterie est paru au Journal officiel. Le budget 2027 entre en lecture définitive (adoption attendue le 18 décembre), avec la résiliation des contrats S06-S10. Les revenus des batteries françaises ont encore baissé en novembre. Rien de nouveau sur les résultats de l'AO neutre P5, le volume de l'AO PPE3 Neutre, l'arrêté ICPE stockage ni le tableau de bord SDES du troisième trimestre.",
+   "essentiel": [
+    "Hybridation : l'arrêté qui fixe à 25 MW la puissance raccordable en HTA des centrales renouvelables avec batterie, et les critères techniques associés, est paru au Journal officiel (selon GreenUnivers).",
+    "Budget 2027 : les motions de censure ont été rejetées le 16 décembre et Sébastien Lecornu a engagé le dernier 49.3 en lecture définitive, pour une adoption attendue le vendredi 18 décembre. Le ministère confirme qu'aucune aide ne s'ajoutera aux « boucliers » prévus pour les petites installations S06-S10 et les agriculteurs.",
+    "Stockage : l'Observatoire de GreenUnivers indique une nouvelle baisse des revenus des batteries françaises en novembre, liée à la moindre production solaire et à des écarts de prix plus faibles.",
+    "M&A / IPP : changement d'actionnaires chez Hexagon Renewable Energy, la plateforme d'IPP de TTR Energy. Par ailleurs, un portefeuille éolien français de 164 MW (en exploitation et en construction) est mis en vente."
+   ],
+   "sections": [
+    "Réglementation & tarifs",
+    "Appels d'offres & marché",
+    "Stockage / BESS",
+    "M&A & IPP",
+    "Projets & industrie",
+    "Technologies & équipements",
+    "À surveiller"
+   ],
+   "items": 11
+  },
   {
    "id": "2026-12-16",
    "date": "2026-12-16",
