@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-17T06:34:12+00:00",
+ "updated": "2026-12-18T06:34:07+00:00",
  "editions": [
+  {
+   "id": "2026-12-18",
+   "date": "2026-12-18",
+   "file": "editions/2026-12-18.md",
+   "title": "Veille PV & BESS — vendredi 18 décembre 2026",
+   "periode": "du jeudi 17 décembre (matin) au vendredi 18 décembre (matin). Le Conseil supérieur de l'énergie a donné un avis favorable à l'arrêté qui échelonne l'arrêt des nouvelles centrales PV et éoliennes. Les contrats S06-S10 passent sur le terrain juridique avant l'adoption définitive du budget, attendue ce soir. Un décret allonge les délais d'instruction des déclarations préalables pour l'agrivoltaïsme. Rien de nouveau sur le volume de l'AO PPE3 Neutre, les résultats de l'AO neutre P5, l'arrêté ICPE stockage, les revenus BESS ni le tableau de bord SDES du troisième trimestre.",
+   "essentiel": [
+    "Arrêté « échelonnement » : le CSE a rendu le 17 décembre un avis favorable au projet d'arrêté qui étale dans le temps les arrêts des nouvelles centrales solaires et éoliennes (ou substantiellement modifiées) pendant les prix négatifs. Ce texte s'appliquera aux lauréats de l'AO PPE3 Neutre.",
+    "Contrats S06-S10 : Sébastien Lecornu a rendu publique une note du Conseil d'État du 19 novembre pour défendre la résiliation, que Le Monde conteste sur l'argument européen. Le SER appelle les parlementaires à saisir le Conseil constitutionnel, et pv magazine annonce de nombreux recours. L'adoption définitive du budget est attendue ce vendredi soir.",
+    "Urbanisme : le décret n° 2026-1171 du 11 décembre ajoute deux mois au délai d'instruction des déclarations préalables pour l'agrivoltaïsme et le PV en zones agricoles, naturelles ou forestières, pour les dossiers déposés à partir du 1er février 2027.",
+    "M&A : Bureau Veritas rachète Everoze, Skyray et BrightWind (environ 160 personnes, 24 M€ de chiffre d'affaires), un pôle de due diligence technique pour l'éolien, le solaire et le stockage. Galileo rachète la part de son partenaire Empower dans leur coentreprise de développement européenne.",
+    "Europe : la France pilote avec huit autres États membres une initiative « omnibus » pour limiter à deux ans les procédures d'autorisation des projets renouvelables, réseau et stockage."
+   ],
+   "sections": [
+    "Réglementation & tarifs",
+    "Appels d'offres & marché",
+    "M&A & IPP",
+    "Projets & industrie",
+    "Juridique",
+    "À surveiller"
+   ],
+   "items": 11
+  },
   {
    "id": "2026-12-17",
    "date": "2026-12-17",
