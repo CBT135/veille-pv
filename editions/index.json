@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-18T06:34:07+00:00",
+ "updated": "2026-12-21T06:34:32+00:00",
  "editions": [
+  {
+   "id": "2026-12-21",
+   "date": "2026-12-21",
+   "file": "editions/2026-12-21.md",
+   "title": "Veille PV & BESS — lundi 21 décembre 2026",
+   "periode": "du vendredi 18 décembre (matin) au lundi 21 décembre (matin). Le budget 2027 a été définitivement adopté vendredi soir. La résiliation des contrats S06-S10 devient l'article 165 de la loi de finances et les saisines du Conseil constitutionnel se préparent. Côté M&A, le Crédit Agricole prend 62,5 % de Solarhona Invest aux côtés de la CNR. Rien de nouveau sur le volume de l'AO PPE3 Neutre, les résultats de l'AO neutre P5, les textes sur l'hybridation et l'ICPE stockage, les revenus BESS en France ni le tableau de bord SDES du troisième trimestre.",
+   "essentiel": [
+    "Budget 2027 adopté le 18 décembre au soir : les contrats S06-S10 de 500 kWc et plus seront résiliés au plus tard le 1er février 2027, sans remboursement des sommes déjà perçues. Un arrêté pourra réduire jusqu'à 10 % la prime du complément de rémunération (CR) pendant les prix négatifs.",
+    "Conseil constitutionnel : le groupe Ensemble pour la République (Agnès Pannier-Runacher, le 19 décembre) et des sénateurs LR et centristes annoncent des saisines visant les contrats PV. Le SER et Enerplan préparent un mémoire en intervention. La décision est attendue avant la promulgation, visée d'ici le 31 décembre.",
+    "Auvergne-Rhône-Alpes : dix fonds de Caisses régionales du Crédit Agricole détiennent désormais 62,5 % de Solarhona Invest, plateforme de la CNR qui vise près de 800 MWc en 2037.",
+    "Flexibilités : la CRE a approuvé le rapport de RTE et Enedis sur les besoins de flexibilité à cinq à dix ans et estime qu'aucun mécanisme de soutien supplémentaire n'est nécessaire, ni pour le stockage ni pour les autres flexibilités.",
+    "Financements et IPP : Entech porte son crédit syndiqué à 80 M€, extensible à 140 M€. Acciona absorbe et retire de la Bourse sa filiale Acciona Energía, valorisée environ 6,5 Md€."
+   ],
+   "sections": [
+    "Réglementation & tarifs",
+    "Stockage / BESS",
+    "Appels d'offres & marché",
+    "M&A & IPP",
+    "Projets & industrie",
+    "Technologies & équipements",
+    "À surveiller"
+   ],
+   "items": 13
+  },
   {
    "id": "2026-12-18",
    "date": "2026-12-18",
