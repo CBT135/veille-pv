@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-21T06:34:32+00:00",
+ "updated": "2026-12-22T06:34:17+00:00",
  "editions": [
+  {
+   "id": "2026-12-22",
+   "date": "2026-12-22",
+   "file": "editions/2026-12-22.md",
+   "title": "Veille PV & BESS — mardi 22 décembre 2026",
+   "periode": "du lundi 21 décembre (matin) au mardi 22 décembre (matin). Le Conseil constitutionnel est désormais saisi de la loi de finances 2027, notamment sur la résiliation des contrats S06-S10, et doit se prononcer avant le 31 décembre. Le tableau de bord SDES du troisième trimestre 2026 est bien en ligne. Rien de nouveau sur le volume de l'AO PPE3 Neutre, les résultats de l'AO neutre P5, les textes sur l'hybridation et l'ICPE stockage, ni les revenus BESS en France.",
+   "essentiel": [
+    "Contrats S06-S10 : selon Le Monde, repris par Tecsol, six recours visent la loi de finances 2027, dont un de plus de 80 députés du centre droit. Le gouvernement a lui-même saisi le Conseil constitutionnel, qui doit statuer avant le 31 décembre.",
+    "La FNES recense plus de 460 producteurs prêts à engager un recours, pour 370 MWc. Ils visent la résiliation des contrats, le rétablissement de l'accise sur l'autoconsommation collective et le doublement de l'IFER.",
+    "AO PPE3 Neutre de janvier : selon pv magazine, ses règles favorisent les centrales hybrides et pourraient pénaliser les projets solaires seuls, mais les revenus des batteries ne couvrent pas encore leur coût.",
+    "SDES : le parc solaire atteint 35,4 GW au 30 septembre 2026. 4,6 GW ont été raccordés sur neuf mois, 3 % de plus qu'en 2025.",
+    "Financement du stockage : NW lève plus de 225 M€ auprès du Crédit Agricole et de BPCE pour 400 batteries JBox (environ 460 MW / 1,1 GWh), à parts égales entre la France et la Finlande, à mettre en service d'ici juin 2027."
+   ],
+   "sections": [
+    "Réglementation & tarifs",
+    "Appels d'offres & marché",
+    "M&A & IPP",
+    "Technologies & équipements",
+    "Statistiques",
+    "À surveiller"
+   ],
+   "items": 9
+  },
   {
    "id": "2026-12-21",
    "date": "2026-12-21",
