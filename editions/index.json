@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-22T06:34:17+00:00",
+ "updated": "2026-12-23T06:33:42+00:00",
  "editions": [
+  {
+   "id": "2026-12-23",
+   "date": "2026-12-23",
+   "file": "editions/2026-12-23.md",
+   "title": "Veille PV & BESS — mercredi 23 décembre 2026",
+   "periode": "du mardi 22 décembre (matin) au mercredi 23 décembre (matin). Le Conseil constitutionnel a mis en ligne les cinq saisines sur l'article 165 (contrats S06-S10) et devrait statuer vers le 27 ou le 28 décembre. Rien de nouveau sur le volume de l'AO PPE3 Neutre, les résultats de l'AO neutre P5, les textes sur l'hybridation et l'ICPE stockage, ni les revenus des batteries en France (Modo Energy, Forsyt Energy).",
+   "essentiel": [
+    "Contrats S06-S10 : le cabinet Gossement détaille les cinq saisines parlementaires visant l'article 165 (affaire n° 2026-919 DC). La décision est attendue le 27 ou le 28 décembre. Contrairement à ce qui a été rapporté, le Premier ministre n'a pas saisi le Conseil sur cet article.",
+    "Le SER et Enerplan ont déposé une contribution extérieure pour demander la censure de l'article 165. Elle met en avant au moins 3 Md€ de prêts bancaires exposés et environ 3,5 GWc de centrales concernées.",
+    "Stockage chez une entreprise locale de distribution : Vialis (SEM de Colmar) et Skysun créent Viasun Batteries, qui prévoit 4 batteries (55 MWh, 13 M€) en Alsace, à mettre en service fin 2027 ou début 2028.",
+    "PPA : selon GreenUnivers, le Groupement Les Mousquetaires veut renégocier ses contrats d'achat d'électricité renouvelable. C'est un signal de la baisse des prix captés.",
+    "Financement : le fonds FIEE 2 de Bpifrance atteint 250 M€ (22 PME et ETI en portefeuille, dont Mexens). Kyotherm (InfraVia) recrute Bertrand Jacquet, qui vient de Green Giraffe."
+   ],
+   "sections": [
+    "Réglementation & tarifs",
+    "Appels d'offres & marché",
+    "Stockage / BESS",
+    "M&A & IPP",
+    "Projets & industrie",
+    "Technologies & équipements",
+    "À surveiller"
+   ],
+   "items": 11
+  },
   {
    "id": "2026-12-22",
    "date": "2026-12-22",
