@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-24T06:33:37+00:00",
+ "updated": "2026-12-25T06:33:03+00:00",
  "editions": [
+  {
+   "id": "2026-12-25",
+   "date": "2026-12-25",
+   "file": "editions/2026-12-25.md",
+   "title": "Veille PV & BESS — vendredi 25 décembre 2026",
+   "periode": "du jeudi 24 décembre (matin) au vendredi 25 décembre (matin). Veille de Noël calme : pas de nouveau texte réglementaire ni de décision du Conseil constitutionnel, et rien de nouveau sur l'AO PPE3 Neutre, les résultats de l'AO neutre P5, l'hybridation, l'ICPE stockage ou les revenus des batteries en France (Modo Energy, Forsyt Energy). L'actualité porte surtout sur des opérations européennes de stockage et de solaire.",
+   "essentiel": [
+    "Sonnedix, IPP soutenu par J.P. Morgan et présent en France, rachète à Sphera Energy un projet de batterie autonome de 250 MW / 4 h (environ 1 GWh) près de Rome, cinq mois après un premier portefeuille de 260 MW en Italie.",
+    "Selon PeakLoad, les propriétaires d'un IPP paneuropéen d'environ 1,3 GW (actifs en exploitation et en construction) préparent sa mise en vente ; l'acteur n'est pas nommé.",
+    "En Allemagne, E.ON cède deux parcs solaires de 5,3 et 22,3 MWc à un investisseur institutionnel accompagné par Susterra, avec des batteries prévues sur les deux sites en 2027 : un format proche des projets sol suivis par Cédric.",
+    "GreenUnivers explique comment JA Solar s'organise face aux nouveaux critères d'origine européenne des appels d'offres français.",
+    "Prix : le CAL27 remonte à 112,73 €/MWh et le CAL28 à 74,02 €/MWh (clôture du 22/12)."
+   ],
+   "sections": [
+    "Appels d'offres & marché",
+    "Stockage / BESS",
+    "M&A & IPP",
+    "À surveiller"
+   ],
+   "items": 8
+  },
   {
    "id": "2026-12-24",
    "date": "2026-12-24",
